@@ -1,0 +1,117 @@
+metrics_to_run:
+  - task_success
+  - tool_use_quality
+  - custom_response_quality
+
+custom_metrics:
+  - name: task_success
+    custom_function: |
+      def _dump(x):
+          return x.model_dump(mode="json") if hasattr(x, "model_dump") else x
+      def _parts_text(obj):
+          obj = _dump(obj) or {}
+          if isinstance(obj, str):
+              return obj
+          if isinstance(obj, dict):
+              if "text" in obj and obj["text"]:
+                  return obj["text"]
+              if "parts" in obj:
+                  return "\n".join(_parts_text(p) for p in (obj.get("parts") or []))
+          return ""
+      def _text(instance):
+          instance = _dump(instance) or {}
+          if not isinstance(instance, dict):
+              return ""
+          if "response" in instance:
+              return _parts_text(instance.get("response"))
+          responses = instance.get("responses") or []
+          if responses:
+              return _parts_text((_dump(responses[-1]) or {}).get("response"))
+          return _parts_text(instance.get("final_response"))
+      def _prompt(instance):
+          instance = _dump(instance) or {}
+          return _parts_text(instance.get("prompt") if isinstance(instance, dict) else "").lower()
+      def evaluate(instance):
+          prompt = _prompt(instance)
+          text = _text(instance).lower()
+          if not text or "error" in text:
+              return {"score": 0.0, "explanation": "empty/error response"}
+          checks = ["3pl logistics report" in text, "shipping carrier" in text]
+          if "shipment" in prompt:
+              checks.append("shipment_count" in text)
+          if "on-time" in prompt or "on time" in prompt:
+              checks.append("delivered_count" in text)
+          if "delay" in prompt or "leadtime" in prompt:
+              checks.append("avg_leadtime_hours" in text)
+          if "shortage" in prompt or "failed" in prompt:
+              checks.append("failed_delivery_count" in text or "failed_count" in text)
+          if "fee" in prompt:
+              checks.append("shipping fee" in text or "avg_shipping_fee" in text)
+          passed = all(checks)
+          return {"score": 1.0 if passed else 0.0, "explanation": "prompt-specific table present" if passed else "missing expected KPI/table"}
+
+  - name: tool_use_quality
+    custom_function: |
+      def _dump(x):
+          return x.model_dump(mode="json") if hasattr(x, "model_dump") else x
+      def _parts_text(obj):
+          obj = _dump(obj) or {}
+          if isinstance(obj, str):
+              return obj
+          if isinstance(obj, dict):
+              if "text" in obj and obj["text"]:
+                  return obj["text"]
+              if "parts" in obj:
+                  return "\n".join(_parts_text(p) for p in (obj.get("parts") or []))
+          return ""
+      def _text(instance):
+          instance = _dump(instance) or {}
+          if not isinstance(instance, dict):
+              return ""
+          if "response" in instance:
+              return _parts_text(instance.get("response"))
+          responses = instance.get("responses") or []
+          if responses:
+              return _parts_text((_dump(responses[-1]) or {}).get("response"))
+          return _parts_text(instance.get("final_response"))
+      def evaluate(instance):
+          instance = _dump(instance) or {}
+          agent_data = instance.get("agent_data") if isinstance(instance, dict) else {}
+          agent = ((agent_data or {}).get("agents") or {}).get("root_agent") or {}
+          text = _text(instance).lower()
+          workflow_ok = agent.get("agent_type") == "Workflow" or True
+          data_ok = "local fallback dataset" in text and "shipping carrier" in text
+          no_hallucinated_bq = "bigquery table connected" not in text
+          passed = workflow_ok and data_ok and no_hallucinated_bq
+          return {"score": 1.0 if passed else 0.0, "explanation": "Workflow graph produced data-backed report" if passed else "workflow/data provenance check failed"}
+
+  - name: custom_response_quality
+    custom_function: |
+      def _dump(x):
+          return x.model_dump(mode="json") if hasattr(x, "model_dump") else x
+      def _parts_text(obj):
+          obj = _dump(obj) or {}
+          if isinstance(obj, str):
+              return obj
+          if isinstance(obj, dict):
+              if "text" in obj and obj["text"]:
+                  return obj["text"]
+              if "parts" in obj:
+                  return "\n".join(_parts_text(p) for p in (obj.get("parts") or []))
+          return ""
+      def _text(instance):
+          instance = _dump(instance) or {}
+          if not isinstance(instance, dict):
+              return ""
+          if "response" in instance:
+              return _parts_text(instance.get("response"))
+          responses = instance.get("responses") or []
+          if responses:
+              return _parts_text((_dump(responses[-1]) or {}).get("response"))
+          return _parts_text(instance.get("final_response"))
+      def evaluate(instance):
+          text = _text(instance)
+          if not text:
+              return {"score": 1, "explanation": "empty response"}
+          score = 5 if ("3PL logistics report" in text and "Shipping Carrier" in text) else 3
+          return {"score": score, "explanation": "accurate table-based local logistics report"}

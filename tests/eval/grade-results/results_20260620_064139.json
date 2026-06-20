@@ -1,0 +1,790 @@
+{
+  "eval_case_results": [
+    {
+      "eval_case_index": 0,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "task_success": {
+              "metric_name": "task_success",
+              "score": 0.0,
+              "explanation": "empty/error response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "tool_use_quality": {
+              "metric_name": "tool_use_quality",
+              "score": 0.0,
+              "explanation": "workflow/data provenance check failed",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 1.0,
+              "explanation": "empty response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_index": 1,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "task_success": {
+              "metric_name": "task_success",
+              "score": 0.0,
+              "explanation": "empty/error response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "tool_use_quality": {
+              "metric_name": "tool_use_quality",
+              "score": 0.0,
+              "explanation": "workflow/data provenance check failed",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 1.0,
+              "explanation": "empty response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_index": 2,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "task_success": {
+              "metric_name": "task_success",
+              "score": 0.0,
+              "explanation": "empty/error response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "tool_use_quality": {
+              "metric_name": "tool_use_quality",
+              "score": 0.0,
+              "explanation": "workflow/data provenance check failed",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 1.0,
+              "explanation": "empty response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_index": 3,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "task_success": {
+              "metric_name": "task_success",
+              "score": 0.0,
+              "explanation": "empty/error response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "tool_use_quality": {
+              "metric_name": "tool_use_quality",
+              "score": 0.0,
+              "explanation": "workflow/data provenance check failed",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 1.0,
+              "explanation": "empty response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    },
+    {
+      "eval_case_index": 4,
+      "response_candidate_results": [
+        {
+          "response_index": 0,
+          "metric_results": {
+            "task_success": {
+              "metric_name": "task_success",
+              "score": 0.0,
+              "explanation": "empty/error response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "tool_use_quality": {
+              "metric_name": "tool_use_quality",
+              "score": 0.0,
+              "explanation": "workflow/data provenance check failed",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            },
+            "custom_response_quality": {
+              "metric_name": "custom_response_quality",
+              "score": 1.0,
+              "explanation": "empty response",
+              "rubric_verdicts": null,
+              "raw_output": null,
+              "error_message": null
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "summary_metrics": [
+    {
+      "metric_name": "task_success",
+      "num_cases_total": 5,
+      "num_cases_valid": 5,
+      "num_cases_error": 0,
+      "mean_score": 0.0,
+      "stdev_score": 0.0,
+      "pass_rate": null
+    },
+    {
+      "metric_name": "tool_use_quality",
+      "num_cases_total": 5,
+      "num_cases_valid": 5,
+      "num_cases_error": 0,
+      "mean_score": 0.0,
+      "stdev_score": 0.0,
+      "pass_rate": null
+    },
+    {
+      "metric_name": "custom_response_quality",
+      "num_cases_total": 5,
+      "num_cases_valid": 5,
+      "num_cases_error": 0,
+      "mean_score": 1.0,
+      "stdev_score": 0.0,
+      "pass_rate": null
+    }
+  ],
+  "win_rates": null,
+  "evaluation_dataset": [
+    {
+      "bigquery_source": null,
+      "gcs_source": null,
+      "eval_cases": [
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "What are the shipment counts per carrier?",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  shipment_count  delivered_count  failed_count\nShipping Carrier A           30000            29212           788\nShipping Carrier B           25000            25000             0\nShipping Carrier C           31000            31000             0\nShipping Carrier D            5608             5511            97\nShipping Carrier E            4391             4391             0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "kpi_summary",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "root_agent": {
+                "agent_id": "root_agent",
+                "agent_type": "Workflow",
+                "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+                "instruction": null,
+                "tools": [],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "root_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  shipment_count  delivered_count  failed_count\nShipping Carrier A           30000            29212           788\nShipping Carrier B           25000            25000             0\nShipping Carrier C           31000            31000             0\nShipping Carrier D            5608             5511            97\nShipping Carrier E            4391             4391             0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        },
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "Show on-time delivery rates for each carrier.",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_count\nShipping Carrier A            29212\nShipping Carrier B            25000\nShipping Carrier C            31000\nShipping Carrier D             5511\nShipping Carrier E             4391\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "ontime_delivery",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "root_agent": {
+                "agent_id": "root_agent",
+                "agent_type": "Workflow",
+                "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+                "instruction": null,
+                "tools": [],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "root_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_count\nShipping Carrier A            29212\nShipping Carrier B            25000\nShipping Carrier C            31000\nShipping Carrier D             5511\nShipping Carrier E             4391\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        },
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "Analyze trip delays: average delivery leadtime per carrier.",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\nShipping Carrier A                29212               31.65                  22.45              309.83\nShipping Carrier B                25000               34.71                  23.37              241.83\nShipping Carrier C                31000               34.53                  23.31              319.31\nShipping Carrier D                 5511               21.92                  20.83              172.54\nShipping Carrier E                 4391               44.31                  23.24              337.56\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "delay_analysis",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "root_agent": {
+                "agent_id": "root_agent",
+                "agent_type": "Workflow",
+                "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+                "instruction": null,
+                "tools": [],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "root_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\nShipping Carrier A                29212               31.65                  22.45              309.83\nShipping Carrier B                25000               34.71                  23.37              241.83\nShipping Carrier C                31000               34.53                  23.31              319.31\nShipping Carrier D                 5511               21.92                  20.83              172.54\nShipping Carrier E                 4391               44.31                  23.24              337.56\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        },
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "Which carrier has the most shortages (failed deliveries)?",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  failed_delivery_count\nShipping Carrier A                    788\nShipping Carrier D                     97\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "shortage_report",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "root_agent": {
+                "agent_id": "root_agent",
+                "agent_type": "Workflow",
+                "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+                "instruction": null,
+                "tools": [],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "root_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  failed_delivery_count\nShipping Carrier A                    788\nShipping Carrier D                     97\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        },
+        {
+          "prompt": {
+            "parts": [
+              {
+                "media_resolution": null,
+                "code_execution_result": null,
+                "executable_code": null,
+                "file_data": null,
+                "function_call": null,
+                "function_response": null,
+                "inline_data": null,
+                "text": "What is the average shipping fee per carrier?",
+                "thought": null,
+                "thought_signature": null,
+                "video_metadata": null,
+                "tool_call": null,
+                "tool_response": null,
+                "part_metadata": null
+              }
+            ],
+            "role": "user"
+          },
+          "responses": [
+            {
+              "response": {
+                "parts": [
+                  {
+                    "media_resolution": null,
+                    "code_execution_result": null,
+                    "executable_code": null,
+                    "file_data": null,
+                    "function_call": null,
+                    "function_response": null,
+                    "inline_data": null,
+                    "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n                                                                                 note\nEstimated Shipping Fee is blank in raw dataset; fee derivation needs Q1 lookup rules.\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                    "thought": null,
+                    "thought_signature": null,
+                    "video_metadata": null,
+                    "tool_call": null,
+                    "tool_response": null,
+                    "part_metadata": null
+                  }
+                ],
+                "role": "model"
+              }
+            }
+          ],
+          "reference": null,
+          "system_instruction": null,
+          "conversation_history": null,
+          "rubric_groups": null,
+          "eval_case_id": "fee_comparison",
+          "intermediate_events": null,
+          "agent_info": null,
+          "agent_data": {
+            "agents": {
+              "root_agent": {
+                "agent_id": "root_agent",
+                "agent_type": "Workflow",
+                "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+                "instruction": null,
+                "tools": [],
+                "sub_agents": []
+              }
+            },
+            "turns": [
+              {
+                "turn_index": 0,
+                "turn_id": "turn_0",
+                "events": [
+                  {
+                    "author": "root_agent",
+                    "content": {
+                      "parts": [
+                        {
+                          "media_resolution": null,
+                          "code_execution_result": null,
+                          "executable_code": null,
+                          "file_data": null,
+                          "function_call": null,
+                          "function_response": null,
+                          "inline_data": null,
+                          "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n                                                                                 note\nEstimated Shipping Fee is blank in raw dataset; fee derivation needs Q1 lookup rules.\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+                          "thought": null,
+                          "thought_signature": null,
+                          "video_metadata": null,
+                          "tool_call": null,
+                          "tool_response": null,
+                          "part_metadata": null
+                        }
+                      ],
+                      "role": "model"
+                    },
+                    "event_time": null,
+                    "state_delta": null,
+                    "active_tools": null
+                  }
+                ]
+              }
+            ]
+          },
+          "user_scenario": null
+        }
+      ],
+      "eval_dataset_df": null,
+      "candidate_name": null
+    }
+  ],
+  "metadata": {
+    "candidate_names": [
+      "candidate_1"
+    ],
+    "dataset_name": null,
+    "dataset_id": null,
+    "creation_timestamp": "2026-06-19T23:41:39.250310Z",
+    "dataset": [
+      {
+        "prompt_display_text": "What are the shipment counts per carrier?",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"What are the shipment counts per carrier?\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  shipment_count  delivered_count  failed_count\nShipping Carrier A           30000            29212           788\nShipping Carrier B           25000            25000             0\nShipping Carrier C           31000            31000             0\nShipping Carrier D            5608             5511            97\nShipping Carrier E            4391             4391             0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  shipment_count  delivered_count  failed_count\\nShipping Carrier A           30000            29212           788\\nShipping Carrier B           25000            25000             0\\nShipping Carrier C           31000            31000             0\\nShipping Carrier D            5608             5511            97\\nShipping Carrier E            4391             4391             0\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"root_agent\": {\"agent_id\": \"root_agent\", \"agent_type\": \"Workflow\", \"description\": \"3PL logistics reporting workflow: parse question, query data, format report.\", \"tools\": [], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"root_agent\", \"content\": {\"parts\": [{\"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  shipment_count  delivered_count  failed_count\\nShipping Carrier A           30000            29212           788\\nShipping Carrier B           25000            25000             0\\nShipping Carrier C           31000            31000             0\\nShipping Carrier D            5608             5511            97\\nShipping Carrier E            4391             4391             0\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"}], \"role\": \"model\"}}]}]}"
+      },
+      {
+        "prompt_display_text": "Show on-time delivery rates for each carrier.",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Show on-time delivery rates for each carrier.\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_count\nShipping Carrier A            29212\nShipping Carrier B            25000\nShipping Carrier C            31000\nShipping Carrier D             5511\nShipping Carrier E             4391\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  delivered_count\\nShipping Carrier A            29212\\nShipping Carrier B            25000\\nShipping Carrier C            31000\\nShipping Carrier D             5511\\nShipping Carrier E             4391\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"root_agent\": {\"agent_id\": \"root_agent\", \"agent_type\": \"Workflow\", \"description\": \"3PL logistics reporting workflow: parse question, query data, format report.\", \"tools\": [], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"root_agent\", \"content\": {\"parts\": [{\"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  delivered_count\\nShipping Carrier A            29212\\nShipping Carrier B            25000\\nShipping Carrier C            31000\\nShipping Carrier D             5511\\nShipping Carrier E             4391\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"}], \"role\": \"model\"}}]}]}"
+      },
+      {
+        "prompt_display_text": "Analyze trip delays: average delivery leadtime per carrier.",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Analyze trip delays: average delivery leadtime per carrier.\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\nShipping Carrier A                29212               31.65                  22.45              309.83\nShipping Carrier B                25000               34.71                  23.37              241.83\nShipping Carrier C                31000               34.53                  23.31              319.31\nShipping Carrier D                 5511               21.92                  20.83              172.54\nShipping Carrier E                 4391               44.31                  23.24              337.56\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\\nShipping Carrier A                29212               31.65                  22.45              309.83\\nShipping Carrier B                25000               34.71                  23.37              241.83\\nShipping Carrier C                31000               34.53                  23.31              319.31\\nShipping Carrier D                 5511               21.92                  20.83              172.54\\nShipping Carrier E                 4391               44.31                  23.24              337.56\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"root_agent\": {\"agent_id\": \"root_agent\", \"agent_type\": \"Workflow\", \"description\": \"3PL logistics reporting workflow: parse question, query data, format report.\", \"tools\": [], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"root_agent\", \"content\": {\"parts\": [{\"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\\nShipping Carrier A                29212               31.65                  22.45              309.83\\nShipping Carrier B                25000               34.71                  23.37              241.83\\nShipping Carrier C                31000               34.53                  23.31              319.31\\nShipping Carrier D                 5511               21.92                  20.83              172.54\\nShipping Carrier E                 4391               44.31                  23.24              337.56\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"}], \"role\": \"model\"}}]}]}"
+      },
+      {
+        "prompt_display_text": "Which carrier has the most shortages (failed deliveries)?",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"Which carrier has the most shortages (failed deliveries)?\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  failed_delivery_count\nShipping Carrier A                    788\nShipping Carrier D                     97\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  failed_delivery_count\\nShipping Carrier A                    788\\nShipping Carrier D                     97\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"root_agent\": {\"agent_id\": \"root_agent\", \"agent_type\": \"Workflow\", \"description\": \"3PL logistics reporting workflow: parse question, query data, format report.\", \"tools\": [], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"root_agent\", \"content\": {\"parts\": [{\"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n          3PL_Name  failed_delivery_count\\nShipping Carrier A                    788\\nShipping Carrier D                     97\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"}], \"role\": \"model\"}}]}]}"
+      },
+      {
+        "prompt_display_text": "What is the average shipping fee per carrier?",
+        "prompt_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"What is the average shipping fee per carrier?\"\n    }\n  ],\n  \"role\": \"user\"\n}",
+        "reference": "",
+        "reference_raw_json": "",
+        "response_display_text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n                                                                                 note\nEstimated Shipping Fee is blank in raw dataset; fee derivation needs Q1 lookup rules.\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data.",
+        "response_raw_json": "{\n  \"parts\": [\n    {\n      \"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n                                                                                 note\\nEstimated Shipping Fee is blank in raw dataset; fee derivation needs Q1 lookup rules.\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"\n    }\n  ],\n  \"role\": \"model\"\n}",
+        "intermediate_events": null,
+        "agent_data": "{\"agents\": {\"root_agent\": {\"agent_id\": \"root_agent\", \"agent_type\": \"Workflow\", \"description\": \"3PL logistics reporting workflow: parse question, query data, format report.\", \"tools\": [], \"sub_agents\": []}}, \"turns\": [{\"turn_index\": 0, \"turn_id\": \"turn_0\", \"events\": [{\"author\": \"root_agent\", \"content\": {\"parts\": [{\"text\": \"3PL logistics report\\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\\n\\n                                                                                 note\\nEstimated Shipping Fee is blank in raw dataset; fee derivation needs Q1 lookup rules.\\n\\nUse this as prototype output; connect BigQuery table/schema later for live ops data.\"}], \"role\": \"model\"}}]}]}"
+      }
+    ]
+  },
+  "agent_info": null
+}

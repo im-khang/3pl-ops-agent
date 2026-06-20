@@ -1,0 +1,269 @@
+{
+  "eval_cases": [
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "What are the shipment counts per carrier?"
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  shipment_count  delivered_count  failed_count\nShipping Carrier A           30000            29212           788\nShipping Carrier B           25000            25000             0\nShipping Carrier C           31000            31000             0\nShipping Carrier D            5608             5511            97\nShipping Carrier E            4391             4391             0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "kpi_summary",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  shipment_count  delivered_count  failed_count\nShipping Carrier A           30000            29212           788\nShipping Carrier B           25000            25000             0\nShipping Carrier C           31000            31000             0\nShipping Carrier D            5608             5511            97\nShipping Carrier E            4391             4391             0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Show on-time delivery rates for each carrier."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_count\nShipping Carrier A            29212\nShipping Carrier B            25000\nShipping Carrier C            31000\nShipping Carrier D             5511\nShipping Carrier E             4391\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "ontime_delivery",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_count\nShipping Carrier A            29212\nShipping Carrier B            25000\nShipping Carrier C            31000\nShipping Carrier D             5511\nShipping Carrier E             4391\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Analyze trip delays: average delivery leadtime per carrier."
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\nShipping Carrier A                29212               31.65                  22.45              309.83\nShipping Carrier B                25000               34.71                  23.37              241.83\nShipping Carrier C                31000               34.53                  23.31              319.31\nShipping Carrier D                 5511               21.92                  20.83              172.54\nShipping Carrier E                 4391               44.31                  23.24              337.56\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "delay_analysis",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  delivered_shipments  avg_leadtime_hours  median_leadtime_hours  max_leadtime_hours\nShipping Carrier A                29212               31.65                  22.45              309.83\nShipping Carrier B                25000               34.71                  23.37              241.83\nShipping Carrier C                31000               34.53                  23.31              319.31\nShipping Carrier D                 5511               21.92                  20.83              172.54\nShipping Carrier E                 4391               44.31                  23.24              337.56\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "Which carrier has the most shortages (failed deliveries)?"
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  failed_delivery_count\nShipping Carrier A                    788\nShipping Carrier D                     97\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "shortage_report",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  failed_delivery_count\nShipping Carrier A                    788\nShipping Carrier D                     97\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "prompt": {
+        "parts": [
+          {
+            "text": "What is the average shipping fee per carrier?"
+          }
+        ],
+        "role": "user"
+      },
+      "responses": [
+        {
+          "response": {
+            "parts": [
+              {
+                "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  avg_shipping_fee_vnd\nShipping Carrier A              125474.0\nShipping Carrier B              125860.0\nShipping Carrier C              125614.0\nShipping Carrier D              126092.0\nShipping Carrier E              126698.0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+              }
+            ],
+            "role": "model"
+          }
+        }
+      ],
+      "eval_case_id": "fee_comparison",
+      "agent_data": {
+        "agents": {
+          "root_agent": {
+            "agent_id": "root_agent",
+            "agent_type": "Workflow",
+            "description": "3PL logistics reporting workflow: parse question, query data, format report.",
+            "tools": [],
+            "sub_agents": []
+          }
+        },
+        "turns": [
+          {
+            "turn_index": 0,
+            "turn_id": "turn_0",
+            "events": [
+              {
+                "author": "root_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "3PL logistics report\nSource: local fallback dataset `e13_excel_case_on_3pl_performance_management.xlsx`.\n\n          3PL_Name  avg_shipping_fee_vnd\nShipping Carrier A              125474.0\nShipping Carrier B              125860.0\nShipping Carrier C              125614.0\nShipping Carrier D              126092.0\nShipping Carrier E              126698.0\n\nUse this as prototype output; connect BigQuery table/schema later for live ops data."
+                    }
+                  ],
+                  "role": "model"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

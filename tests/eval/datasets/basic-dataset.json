@@ -1,0 +1,59 @@
+{
+  "eval_cases": [
+    {
+      "eval_case_id": "kpi_summary",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What are the shipment counts per carrier?"
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "ontime_delivery",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Show on-time delivery rates for each carrier."
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "delay_analysis",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Analyze trip delays: average delivery leadtime per carrier."
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "shortage_report",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Which carrier has the most shortages (failed deliveries)?"
+          }
+        ]
+      }
+    },
+    {
+      "eval_case_id": "fee_comparison",
+      "prompt": {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What is the average shipping fee per carrier?"
+          }
+        ]
+      }
+    }
+  ]
+}

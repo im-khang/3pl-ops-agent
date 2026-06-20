@@ -1,0 +1,7 @@
+name: 3pl-ops-agent
+version: 0.1.0
+description: 3PL logistics reporting agent using ADK 2.0 Workflow API
+agent:
+  entrypoint: app.agent:app
+  path: .
+runtime: agent_runtime

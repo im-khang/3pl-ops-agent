@@ -1,0 +1,362 @@
+2026-06-20 00:31:11,607 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-06-20 00:31:11,607 - INFO - local_storage.py:88 - Using per-agent session storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+2026-06-20 00:31:11,607 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [54844]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61391 - "GET / HTTP/1.1" 404 Not Found
+2026-06-20 00:31:12,028 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app/.adk/session.db
+2026-06-20 00:31:12,036 - INFO - api_server.py:860 - New session created: 78d307d0-0596-41fc-90a2-df4c6c63f027
+INFO:     127.0.0.1:61392 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-06-20 00:31:12,038 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:31:12,038 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:31:15,298 - WARNING - runners.py:395 - App name mismatch detected. The runner is configured with app name "threepl-ops-agent", but the root agent was loaded from "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app", which implies app name "app".
+INFO:     127.0.0.1:61393 - "POST /run_sse HTTP/1.1" 200 OK
+2026-06-20 00:31:15,312 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/threepl-ops-agent/.adk/session.db
+2026-06-20 00:31:15,315 - ERROR - api_server.py:1601 - Error in event_generator: Session not found: 78d307d0-0596-41fc-90a2-df4c6c63f027. The runner is configured with app name "threepl-ops-agent", but the root agent was loaded from "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app", which implies app name "app". Ensure the runner app_name matches that directory or pass app_name explicitly when constructing the runner. The mismatch prevents the runner from locating the session. To automatically create a session when missing, set auto_create_session=True when constructing the runner.
+Traceback (most recent call last):
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/api_server.py", line 1573, in event_generator
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 1037, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 457, in _run_node_async
+    session = await self._get_or_create_session(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 861, in _get_or_create_session
+    raise SessionNotFoundError(message)
+google.adk.errors.session_not_found_error.SessionNotFoundError: Session not found: 78d307d0-0596-41fc-90a2-df4c6c63f027. The runner is configured with app name "threepl-ops-agent", but the root agent was loaded from "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app", which implies app name "app". Ensure the runner app_name matches that directory or pass app_name explicitly when constructing the runner. The mismatch prevents the runner from locating the session. To automatically create a session when missing, set auto_create_session=True when constructing the runner.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-06-20 00:31:15,502 - INFO - runners.py:2115 - Closing runner...
+2026-06-20 00:31:15,502 - INFO - runners.py:2128 - Runner closed.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54844]
+2026-06-20 00:33:19,684 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-06-20 00:33:19,684 - INFO - local_storage.py:88 - Using per-agent session storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+2026-06-20 00:33:19,685 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [54930]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61484 - "GET / HTTP/1.1" 404 Not Found
+2026-06-20 00:33:19,865 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app/.adk/session.db
+2026-06-20 00:33:19,867 - INFO - api_server.py:860 - New session created: 8d0a19ca-a920-445e-8736-85c93ffa115d
+INFO:     127.0.0.1:61485 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-06-20 00:33:19,869 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:33:19,869 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:33:29,310 - WARNING - runners.py:395 - App name mismatch detected. The runner is configured with app name "threepl-ops-agent", but the root agent was loaded from "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app", which implies app name "app".
+INFO:     127.0.0.1:61486 - "POST /run_sse HTTP/1.1" 200 OK
+2026-06-20 00:33:29,317 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/threepl-ops-agent/.adk/session.db
+2026-06-20 00:33:29,319 - ERROR - api_server.py:1601 - Error in event_generator: Session not found: 8d0a19ca-a920-445e-8736-85c93ffa115d. The runner is configured with app name "threepl-ops-agent", but the root agent was loaded from "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app", which implies app name "app". Ensure the runner app_name matches that directory or pass app_name explicitly when constructing the runner. The mismatch prevents the runner from locating the session. To automatically create a session when missing, set auto_create_session=True when constructing the runner.
+Traceback (most recent call last):
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/api_server.py", line 1573, in event_generator
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 1037, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 457, in _run_node_async
+    session = await self._get_or_create_session(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 861, in _get_or_create_session
+    raise SessionNotFoundError(message)
+google.adk.errors.session_not_found_error.SessionNotFoundError: Session not found: 8d0a19ca-a920-445e-8736-85c93ffa115d. The runner is configured with app name "threepl-ops-agent", but the root agent was loaded from "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app", which implies app name "app". Ensure the runner app_name matches that directory or pass app_name explicitly when constructing the runner. The mismatch prevents the runner from locating the session. To automatically create a session when missing, set auto_create_session=True when constructing the runner.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-06-20 00:33:29,516 - INFO - runners.py:2115 - Closing runner...
+2026-06-20 00:33:29,517 - INFO - runners.py:2128 - Runner closed.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [54930]
+2026-06-20 00:35:30,113 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-06-20 00:35:30,113 - INFO - local_storage.py:88 - Using per-agent session storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+2026-06-20 00:35:30,113 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [55017]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61583 - "GET / HTTP/1.1" 404 Not Found
+2026-06-20 00:35:30,290 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app/.adk/session.db
+2026-06-20 00:35:30,293 - INFO - api_server.py:860 - New session created: 88821b90-9003-4433-8ce9-791bc2041a8f
+INFO:     127.0.0.1:61584 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-06-20 00:35:30,295 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:35:30,295 - INFO - envs.py:90 - No .env file found for app
+INFO:     127.0.0.1:61585 - "POST /run_sse HTTP/1.1" 200 OK
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/tools/function_tool.py:95: UserWarning: [EXPERIMENTAL] feature FeatureName.JSON_SCHEMA_FOR_FUNC_DECL is enabled.
+  build_function_declaration(
+2026-06-20 00:35:39,543 - ERROR - _node_runner.py:153 - Node execution failed with exception
+Traceback (most recent call last):
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 135, in run
+    await self._execute_node(ctx, node_input)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 255, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 269, in _run_node_loop
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_base_node.py", line 217, in run
+    async for item in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 559, in _run_impl
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_llm_agent_wrapper.py", line 339, in run_llm_agent_as_node
+    async for event in run_iter:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 305, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 515, in _run_async_impl
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 889, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 968, in _run_one_step_async
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1362, in _call_llm_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1340, in _call_llm_with_tracing
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1423, in _run_and_handle_error
+    async for response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 408, in _run_and_handle_error
+    raise model_error
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 385, in _run_and_handle_error
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 190, in generate_content_async
+    await self._preprocess_request(llm_request)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 486, in _preprocess_request
+    if self._api_backend == GoogleLLMVariant.GEMINI_API:
+       ^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 358, in _api_backend
+    if self.api_client.vertexai
+       ^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 352, in api_client
+    return Client(**kwargs)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 341, in __init__
+    self._api_client = self._get_api_client(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 392, in _get_api_client
+    return BaseApiClient(
+           ^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 788, in __init__
+    raise ValueError(
+ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://ai.google.dev/gemini-api/docs/api-key.
+2026-06-20 00:35:39,545 - ERROR - runners.py:819 - Root node root_agent failed.
+Traceback (most recent call last):
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 815, in _cleanup_root_task
+    await task
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 560, in _drive_root_node
+    raise ctx.error
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 135, in run
+    await self._execute_node(ctx, node_input)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 255, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 269, in _run_node_loop
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_base_node.py", line 217, in run
+    async for item in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 559, in _run_impl
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_llm_agent_wrapper.py", line 339, in run_llm_agent_as_node
+    async for event in run_iter:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 305, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 515, in _run_async_impl
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 889, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 968, in _run_one_step_async
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1362, in _call_llm_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1340, in _call_llm_with_tracing
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1423, in _run_and_handle_error
+    async for response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 408, in _run_and_handle_error
+    raise model_error
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 385, in _run_and_handle_error
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 190, in generate_content_async
+    await self._preprocess_request(llm_request)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 486, in _preprocess_request
+    if self._api_backend == GoogleLLMVariant.GEMINI_API:
+       ^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 358, in _api_backend
+    if self.api_client.vertexai
+       ^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 352, in api_client
+    return Client(**kwargs)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 341, in __init__
+    self._api_client = self._get_api_client(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 392, in _get_api_client
+    return BaseApiClient(
+           ^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 788, in __init__
+    raise ValueError(
+ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://ai.google.dev/gemini-api/docs/api-key.
+2026-06-20 00:35:39,547 - ERROR - api_server.py:1601 - Error in event_generator: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://ai.google.dev/gemini-api/docs/api-key.
+Traceback (most recent call last):
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/api_server.py", line 1573, in event_generator
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 1037, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 574, in _run_node_async
+    await self._cleanup_root_task(task, self.agent.name)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 815, in _cleanup_root_task
+    await task
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/runners.py", line 560, in _drive_root_node
+    raise ctx.error
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 135, in run
+    await self._execute_node(ctx, node_input)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 255, in _execute_node
+    await self._run_node_loop(ctx, node_input)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_node_runner.py", line 269, in _run_node_loop
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_base_node.py", line 217, in run
+    async for item in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 559, in _run_impl
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/workflow/_llm_agent_wrapper.py", line 339, in run_llm_agent_as_node
+    async for event in run_iter:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/base_agent.py", line 305, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/agents/llm_agent.py", line 515, in _run_async_impl
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 889, in run_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 968, in _run_one_step_async
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1362, in _call_llm_async
+    async for event in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1340, in _call_llm_with_tracing
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 1423, in _run_and_handle_error
+    async for response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 408, in _run_and_handle_error
+    raise model_error
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/flows/llm_flows/base_llm_flow.py", line 385, in _run_and_handle_error
+    async for llm_response in agen:
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 190, in generate_content_async
+    await self._preprocess_request(llm_request)
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 486, in _preprocess_request
+    if self._api_backend == GoogleLLMVariant.GEMINI_API:
+       ^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 358, in _api_backend
+    if self.api_client.vertexai
+       ^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/.local/share/uv/python/cpython-3.12.13-macos-aarch64-none/lib/python3.12/functools.py", line 998, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/models/google_llm.py", line 352, in api_client
+    return Client(**kwargs)
+           ^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 341, in __init__
+    self._api_client = self._get_api_client(
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/client.py", line 392, in _get_api_client
+    return BaseApiClient(
+           ^^^^^^^^^^^^^^
+  File "/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/genai/_api_client.py", line 788, in __init__
+    raise ValueError(
+ValueError: No API key was provided. Please pass a valid API key. Learn how to create an API key at https://ai.google.dev/gemini-api/docs/api-key.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-06-20 00:35:39,719 - INFO - runners.py:2115 - Closing runner...
+2026-06-20 00:35:39,719 - INFO - runners.py:2128 - Runner closed.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55017]
+2026-06-20 00:42:03,295 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-06-20 00:42:03,296 - INFO - local_storage.py:88 - Using per-agent session storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+2026-06-20 00:42:03,296 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [55258]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61844 - "GET / HTTP/1.1" 404 Not Found
+2026-06-20 00:42:03,490 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app/.adk/session.db
+2026-06-20 00:42:03,492 - INFO - api_server.py:860 - New session created: 3f53ef08-e158-405a-92ab-70e7504c8211
+INFO:     127.0.0.1:61845 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-06-20 00:42:03,494 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:42:03,494 - INFO - envs.py:90 - No .env file found for app
+INFO:     127.0.0.1:61846 - "POST /run_sse HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-06-20 00:42:09,254 - INFO - runners.py:2115 - Closing runner...
+2026-06-20 00:42:09,254 - INFO - runners.py:2128 - Runner closed.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55258]
+2026-06-20 00:42:24,716 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-06-20 00:42:24,716 - INFO - local_storage.py:88 - Using per-agent session storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+2026-06-20 00:42:24,717 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [55281]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18081 (Press CTRL+C to quit)
+INFO:     127.0.0.1:61870 - "GET / HTTP/1.1" 404 Not Found
+2026-06-20 00:42:24,940 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app/.adk/session.db
+2026-06-20 00:42:24,941 - INFO - api_server.py:860 - New session created: 931c9388-c797-47ba-b1f0-2d8afd3f4907
+INFO:     127.0.0.1:61871 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-06-20 00:42:24,943 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:42:24,944 - INFO - envs.py:90 - No .env file found for app
+INFO:     127.0.0.1:61872 - "POST /run_sse HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-06-20 00:42:30,679 - INFO - runners.py:2115 - Closing runner...
+2026-06-20 00:42:30,679 - INFO - runners.py:2128 - Runner closed.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55281]
+2026-06-20 00:46:33,376 - INFO - service_factory.py:266 - Using in-memory memory service
+2026-06-20 00:46:33,376 - INFO - local_storage.py:88 - Using per-agent session storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+2026-06-20 00:46:33,376 - INFO - local_storage.py:120 - Using per-agent artifact storage rooted at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/cli/fast_api.py:553: UserWarning: [EXPERIMENTAL] InMemoryCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  credential_service = InMemoryCredentialService()
+/Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/.venv/lib/python3.12/site-packages/google/adk/auth/credential_service/in_memory_credential_service.py:33: UserWarning: [EXPERIMENTAL] BaseCredentialService: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+  super().__init__()
+INFO:     Started server process [55473]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:18080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62034 - "GET / HTTP/1.1" 404 Not Found
+2026-06-20 00:46:33,754 - INFO - local_storage.py:64 - Creating local session service at /Users/nguyenduykhang/kaggle-5days-vibe-coding/3pl-ops-agent/app/.adk/session.db
+2026-06-20 00:46:33,756 - INFO - api_server.py:860 - New session created: 6377e02d-82f0-4ea6-a037-dab17fe91a4d
+INFO:     127.0.0.1:62035 - "POST /apps/app/users/cli-user/sessions HTTP/1.1" 200 OK
+2026-06-20 00:46:33,758 - INFO - envs.py:90 - No .env file found for app
+2026-06-20 00:46:33,758 - INFO - envs.py:90 - No .env file found for app
+INFO:     127.0.0.1:62036 - "POST /run_sse HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2026-06-20 00:46:39,191 - INFO - runners.py:2115 - Closing runner...
+2026-06-20 00:46:39,191 - INFO - runners.py:2128 - Runner closed.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [55473]
